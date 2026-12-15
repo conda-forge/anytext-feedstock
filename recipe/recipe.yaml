@@ -1,5 +1,5 @@
 context:
-  version: "9.6.0"
+  version: "9.6.1"
 
 package:
   name: anytext
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/anytext/anytext-${{ version }}.tar.gz
-  sha256: 5be11f8e03b0ccfbfded8115c3144de01c97947f3e130c2c67f30aa279bed9ff
+  sha256: 7766a5d7208b9615a39e8fec0e588f2ce6b45167cca02f521150e5182ecc69ec
 
 build:
   number: 0
